@@ -1,0 +1,3 @@
+Welcome to the SEC-250 wiki!
+
+In this assignment, I had the chance to play the first module of the kc7 cyber detective game (Rap Beef). After log in to the game, there is a good context about the two rappers beef, Dwake and Present. Basically, Dwake dissed Present in a song, so to get back at him. Present decided to find dirt on Dwake. With the help of his cousin, he was able to get access into the record files of Dwake's label, where his personal information is stored. In the game, I assisted finding those files using Kusto Query Language. First, I got access to the CEO of Dwake's label (OWL) and from there found sensitive information about Dwake. Leading to his accounts being tempered with. 
