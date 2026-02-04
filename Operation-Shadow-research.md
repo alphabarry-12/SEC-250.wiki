@@ -34,17 +34,29 @@ The severity of the Apache 2.4.49 vulnerability, I will say is a 8. This is beca
 
 4. After reading the risk acceptance form, explain WHY TechNova chose to  keep the vulnerable server running instead of patching immediately.
 
-TechNova chose to keep the vulnerable server running instead of patching
+TechNova chose to keep the vulnerable server running instead of patching immediately so they know who infiltrated their system. 
 
 5. Do you agree or disagree with TechNova's decision? Support your answer with specific reasoning about business vs. security trade-offs.
 
+I disagree with TechNova's decision because patching their vulnerable server wouldn't lead it to be tempered with. 
+
 6. What compensating controls (safety measures) did TechNova put in place to reduce risk while keeping the vulnerable server running?
+
+Not having important ports open. 
 
 7. Are these compensating controls adequate? What additional controls would you recommend?
 
+I feel like the compensating controls adequate. I would recommend TechNova to use TACACS.
+
 8. Is it ethical for a company to knowingly run vulnerable systems? 
+
+It is not ethical for a company to knowingly run vulnerable systems.
 
 9. Under what circumstances is this acceptable vs. negligent?
 
+Under no circumstance is this acceptable because failing to fully secure systems leads to disaster. 
+
 10. If TechNova were breached by a real attacker, should the leadership team face legal consequences? Why or why not?
+
+I do think the leadership team should face legal consequences because it's their responsibility to begin with. 
 
